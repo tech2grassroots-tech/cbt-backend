@@ -4,6 +4,7 @@ const createExam = async ({
   courseId,
   title,
   description,
+  instructions,
   duration,
   totalMarks,
   passMark,
@@ -57,6 +58,7 @@ const createExam = async ({
       courseId,
       title,
       description,
+      instructions,
       duration,
       totalMarks,
       passMark,
@@ -126,7 +128,9 @@ const updateExam = async (
   id,
   {
     title,
+    courseId,
     description,
+    instructions,
     duration,
     totalMarks,
     passMark,
@@ -141,6 +145,18 @@ const updateExam = async (
     const error = new Error("Archived exams cannot be edited");
     error.statusCode = 400;
     throw error;
+  }
+
+  if (courseId !== undefined) {
+    const course = await prisma.course.findUnique({
+      where: { id: courseId },
+    });
+
+    if (!course) {
+      const error = new Error("Course not found");
+      error.statusCode = 404;
+      throw error;
+    }
   }
 
   if (duration !== undefined && duration <= 0) {
@@ -193,7 +209,9 @@ const updateExam = async (
     where: { id },
     data: {
       ...(title !== undefined && { title }),
+      ...(courseId !== undefined && { courseId }),
       ...(description !== undefined && { description }),
+      ...(instructions !== undefined && { instructions }),
       ...(duration !== undefined && { duration }),
       ...(totalMarks !== undefined && { totalMarks }),
       ...(passMark !== undefined && { passMark }),

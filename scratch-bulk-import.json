@@ -1,0 +1,484 @@
+{
+  "questions": [
+    {
+      "order": 1,
+      "question": "What is the full meaning of HTML?",
+      "options": {
+        "A": "Hyper Text Markup Language",
+        "B": "High Text Machine Language",
+        "C": "Hyper Transfer Making Language",
+        "D": "Home Tool Markup Language"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 2,
+      "question": "What is HTML mainly used for?",
+      "options": {
+        "A": "Creating computer games",
+        "B": "Structuring web pages",
+        "C": "Editing videos",
+        "D": "Playing music"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 3,
+      "question": "Which of the following is used to write HTML code?",
+      "options": {
+        "A": "Calculator",
+        "B": "Notepad",
+        "C": "Media Player",
+        "D": "Paint"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 4,
+      "question": "Which of these is a web browser?",
+      "options": {
+        "A": "Microsoft Word",
+        "B": "CorelDRAW",
+        "C": "Google Chrome",
+        "D": "Notepad"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 5,
+      "question": "What is the correct file extension for an HTML document?",
+      "options": {
+        "A": ".docx",
+        "B": ".html",
+        "C": ".mp3",
+        "D": ".jpg"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 6,
+      "question": "Which tag is used to define the beginning of an HTML document?",
+      "options": {
+        "A": "<html>",
+        "B": "<body>",
+        "C": "<head>",
+        "D": "<title>"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 7,
+      "question": "Which HTML tag contains the visible content of a web page?",
+      "options": {
+        "A": "<head>",
+        "B": "<title>",
+        "C": "<body>",
+        "D": "<meta>"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 8,
+      "question": "Which tag is used to give a web page a title?",
+      "options": {
+        "A": "<body>",
+        "B": "<title>",
+        "C": "<p>",
+        "D": "<h1>"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 9,
+      "question": "HTML tags are usually written inside which symbols?",
+      "options": {
+        "A": "( )",
+        "B": "{ }",
+        "C": "[ ]",
+        "D": "< >"
+      },
+      "correctAnswer": "D",
+      "marks": 1
+    },
+    {
+      "order": 10,
+      "question": "Which of the following is a correct HTML heading tag?",
+      "options": {
+        "A": "<heading>",
+        "B": "<h1>",
+        "C": "<headings>",
+        "D": "<header1>"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 11,
+      "question": "Which HTML tag is used to create a paragraph?",
+      "options": {
+        "A": "<p>",
+        "B": "<h1>",
+        "C": "<br>",
+        "D": "<img>"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 12,
+      "question": "Which tag is used to make text bold?",
+      "options": {
+        "A": "<i>",
+        "B": "<u>",
+        "C": "<b>",
+        "D": "<p>"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 13,
+      "question": "Which tag is used to italicize text?",
+      "options": {
+        "A": "<strong>",
+        "B": "<i>",
+        "C": "<br>",
+        "D": "<hr>"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 14,
+      "question": "Which HTML tag is used to insert a line break?",
+      "options": {
+        "A": "<break>",
+        "B": "<line>",
+        "C": "<br>",
+        "D": "<lb>"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 15,
+      "question": "Which tag is used to insert a horizontal line?",
+      "options": {
+        "A": "<hr>",
+        "B": "<br>",
+        "C": "<line>",
+        "D": "<h1>"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 16,
+      "question": "Which HTML tag is used to insert an image?",
+      "options": {
+        "A": "<picture>",
+        "B": "<image>",
+        "C": "<img>",
+        "D": "<photo>"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 17,
+      "question": "Which attribute specifies the location of an image?",
+      "options": {
+        "A": "href",
+        "B": "src",
+        "C": "alt",
+        "D": "width"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 18,
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "options": {
+        "A": "<link>",
+        "B": "<a>",
+        "C": "<href>",
+        "D": "<url>"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 19,
+      "question": "Which attribute is used to specify the destination of a hyperlink?",
+      "options": {
+        "A": "src",
+        "B": "name",
+        "C": "href",
+        "D": "alt"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 20,
+      "question": "Which HTML tag is used to create an unordered list?",
+      "options": {
+        "A": "<ol>",
+        "B": "<ul>",
+        "C": "<li>",
+        "D": "<list>"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 21,
+      "question": "Which HTML tag is used to create an ordered list?",
+      "options": {
+        "A": "<ol>",
+        "B": "<ul>",
+        "C": "<p>",
+        "D": "<br>"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 22,
+      "question": "Which tag is used to create an individual list item?",
+      "options": {
+        "A": "<item>",
+        "B": "<list>",
+        "C": "<li>",
+        "D": "<ul>"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 23,
+      "question": "What is the purpose of the <h1> tag?",
+      "options": {
+        "A": "To insert an image",
+        "B": "To create the largest standard HTML heading",
+        "C": "To create a paragraph",
+        "D": "To change text colour"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 24,
+      "question": "What is a closing tag?",
+      "options": {
+        "A": "A tag that ends an HTML element",
+        "B": "A tag that opens a browser",
+        "C": "A tag that deletes a file",
+        "D": "A tag that creates an image"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 25,
+      "question": "Which of the following is a correct closing paragraph tag?",
+      "options": {
+        "A": "<p>",
+        "B": "<p/>",
+        "C": "</p>",
+        "D": "<\\p>"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 26,
+      "question": "What is the full meaning of CSS?",
+      "options": {
+        "A": "Computer Style System",
+        "B": "Cascading Style Sheets",
+        "C": "Creative Styling Software",
+        "D": "Colourful Style Sheets"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 27,
+      "question": "What is CSS mainly used for?",
+      "options": {
+        "A": "Adding styles and appearance to web pages",
+        "B": "Writing computer viruses",
+        "C": "Creating databases",
+        "D": "Playing videos"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 28,
+      "question": "Which of the following can CSS change on a web page?",
+      "options": {
+        "A": "Text colour",
+        "B": "Background colour",
+        "C": "Font size",
+        "D": "All of the above"
+      },
+      "correctAnswer": "D",
+      "marks": 1
+    },
+    {
+      "order": 29,
+      "question": "Which CSS property is used to change the colour of text?",
+      "options": {
+        "A": "background-color",
+        "B": "font-size",
+        "C": "color",
+        "D": "text-style"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 30,
+      "question": "Which CSS property is used to change the background colour of a web page?",
+      "options": {
+        "A": "background-color",
+        "B": "font-family",
+        "C": "color",
+        "D": "margin"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 31,
+      "question": "Which CSS property is used to increase or decrease text size?",
+      "options": {
+        "A": "font-color",
+        "B": "font-size",
+        "C": "text-size",
+        "D": "text-color"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 32,
+      "question": "Which CSS property is used to change the typeface of text?",
+      "options": {
+        "A": "font-family",
+        "B": "font-size",
+        "C": "background",
+        "D": "border"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 33,
+      "question": "Which symbol is used to select an HTML element by its ID in CSS?",
+      "options": {
+        "A": ". (Full stop)",
+        "B": "# (Hash)",
+        "C": "@ (At sign)",
+        "D": "& (Ampersand)"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 34,
+      "question": "Which symbol is used to select an HTML element by its class in CSS?",
+      "options": {
+        "A": "#",
+        "B": "@",
+        "C": ".",
+        "D": "&"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 35,
+      "question": "Which of the following is a correct CSS declaration for making text red?",
+      "options": {
+        "A": "color: red;",
+        "B": "text: red;",
+        "C": "font: red;",
+        "D": "colour = red;"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 36,
+      "question": "Which of the following is the correct way to write a CSS comment?",
+      "options": {
+        "A": "// This is a comment",
+        "B": "<!-- This is a comment -->",
+        "C": "/* This is a comment */",
+        "D": "** This is a comment **"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 37,
+      "question": "Where is the internal CSS usually written in an HTML document?",
+      "options": {
+        "A": "Inside the <style> tag",
+        "B": "Inside the <img> tag",
+        "C": "Inside the <p> tag",
+        "D": "Inside the <footer> tag"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    },
+    {
+      "order": 38,
+      "question": "Which HTML attribute is used to apply inline CSS?",
+      "options": {
+        "A": "class",
+        "B": "id",
+        "C": "style",
+        "D": "href"
+      },
+      "correctAnswer": "C",
+      "marks": 1
+    },
+    {
+      "order": 39,
+      "question": "Which of the following correctly links an external CSS file to an HTML document?",
+      "options": {
+        "A": "<css src=\"style.css\">",
+        "B": "<link rel=\"stylesheet\" href=\"style.css\">",
+        "C": "<style href=\"style.css\">",
+        "D": "<script src=\"style.css\">"
+      },
+      "correctAnswer": "B",
+      "marks": 1
+    },
+    {
+      "order": 40,
+      "question": "What is the difference between HTML and CSS?",
+      "options": {
+        "A": "HTML structures a web page while CSS styles it",
+        "B": "HTML styles a web page while CSS creates images",
+        "C": "Both are used only for calculations",
+        "D": "Both are used for playing music"
+      },
+      "correctAnswer": "A",
+      "marks": 1
+    }
+  ]
+}

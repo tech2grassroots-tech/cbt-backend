@@ -126,6 +126,7 @@ const getAvailableExams = async (studentId) => {
       id: exam.id,
       title: exam.title,
       description: exam.description,
+      instructions: exam.instructions,
       duration: exam.duration,
       totalMarks: exam.totalMarks,
       passMark: exam.passMark,
