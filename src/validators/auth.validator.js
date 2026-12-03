@@ -28,6 +28,13 @@ const studentRegistrationSchema = Joi.object({
       "string.empty": "Course is required",
     }),
 
+  schoolId: Joi.string()
+    .trim()
+    .required()
+    .messages({
+      "string.empty": "School is required",
+    }),
+
   password: Joi.string()
     .min(8)
     .max(100)

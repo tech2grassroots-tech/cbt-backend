@@ -87,6 +87,12 @@ const studentSelect = {
   phoneNumber: true,
   profileImage: true,
   createdAt: true,
+  school: {
+    select: {
+      id: true,
+      name: true,
+    },
+  },
   user: {
     select: {
       isActive: true,

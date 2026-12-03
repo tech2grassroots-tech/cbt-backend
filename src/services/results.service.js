@@ -179,6 +179,12 @@ const getAllResults = async (filters = {}) => {
           registrationNumber: true,
           phoneNumber: true,
           profileImage: true,
+          school: {
+            select: {
+              id: true,
+              name: true,
+            },
+          },
         },
       },
 
@@ -231,6 +237,12 @@ const getResultById = async (resultId) => {
           registrationNumber: true,
           phoneNumber: true,
           profileImage: true,
+          school: {
+            select: {
+              id: true,
+              name: true,
+            },
+          },
         },
       },
 
@@ -291,6 +303,12 @@ const getStudentResults = async (studentId) => {
       id: true,
       fullName: true,
       registrationNumber: true,
+      school: {
+        select: {
+          id: true,
+          name: true,
+        },
+      },
     },
   });
 

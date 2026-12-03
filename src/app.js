@@ -12,6 +12,7 @@ const resultRoutes = require("./routes/result.route");
 const transcriptRoutes = require("./routes/transcript.route");
 const adminRoutes = require("./routes/admin.route");
 const leaderboardRoutes = require("./routes/leadearboard.route");
+const schoolController = require("./controllers/school.controllers");
 
 const app = express();
 
@@ -42,6 +43,7 @@ app.get("/api/health", (req, res) => {
 });
 
 app.use("/api/auth", authRoutes);
+app.get("/api/schools", schoolController.getAvailableSchools);
 app.use("/api/courses", courseRoutes);
 app.use("/api/students", studentRoutes);
 app.use("/api/exams", examRoutes);

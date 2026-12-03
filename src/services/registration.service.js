@@ -7,8 +7,22 @@ const registerStudent = async ({
   fullName,
   phoneNumber,
   courseId,
+  schoolId,
   password,
 }) => {
+  const school = await prisma.school.findFirst({
+    where: {
+      id: schoolId,
+      isActive: true,
+    },
+  });
+
+  if (!school) {
+    const error = new Error("Selected school does not exist or is inactive");
+    error.statusCode = 404;
+    throw error;
+  }
+
   // Check that the course exists and is active
   const course = await prisma.course.findFirst({
     where: {
@@ -60,6 +74,7 @@ const registerStudent = async ({
     const student = await tx.student.create({
       data: {
         userId: user.id,
+        schoolId: school.id,
         registrationNumber,
         fullName,
         phoneNumber,
@@ -86,6 +101,10 @@ const registerStudent = async ({
     studentId: result.student.id,
     fullName: result.student.fullName,
     registrationNumber: result.student.registrationNumber,
+    school: {
+      id: school.id,
+      name: school.name,
+    },
     course: {
       id: course.id,
       name: course.name,

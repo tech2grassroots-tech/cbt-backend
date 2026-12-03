@@ -29,6 +29,12 @@ router.get("/me", authenticate, async (req, res) => {
         fullName: true,
         phoneNumber: true,
         profileImage: true,
+        school: {
+          select: {
+            id: true,
+            name: true,
+          },
+        },
         createdAt: true,
         updatedAt: true,
 

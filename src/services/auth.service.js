@@ -24,7 +24,12 @@ const loginStudent = async ({ registrationNumber, password }) => {
     include: {
 
       user: true,
-
+      school: {
+        select: {
+          id: true,
+          name: true,
+        },
+      },
       enrollments: {
 
         include: {
@@ -114,11 +119,12 @@ const loginStudent = async ({ registrationNumber, password }) => {
       id: student.id,
 
       fullName: student.fullName,
-
       registrationNumber: student.registrationNumber,
-
       phoneNumber: student.phoneNumber,
-
+      school: student.school ? {
+        id: student.school.id,
+        name: student.school.name,
+      } : null,
       courses: student.enrollments.map((enrollment) => ({
 
         id: enrollment.course.id,

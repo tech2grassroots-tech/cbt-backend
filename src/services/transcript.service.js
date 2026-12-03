@@ -29,6 +29,12 @@ const listTranscripts = async (search) => {
         select: {
           fullName: true,
           registrationNumber: true,
+          school: {
+            select: {
+              id: true,
+              name: true,
+            },
+          },
         },
       },
       exam: {
@@ -50,12 +56,32 @@ const listTranscripts = async (search) => {
 };
 
 const getTranscriptFile = async (transcriptId) => {
-  const transcript = await prisma.transcript.findUnique({
+  let transcript = await prisma.transcript.findUnique({
     where: { id: transcriptId },
-    select: { fileName: true },
+    select: {
+      fileName: true,
+      resultId: true,
+      schoolName: true,
+      result: {
+        select: {
+          student: {
+            select: {
+              school: {
+                select: { name: true },
+              },
+            },
+          },
+        },
+      },
+    },
   });
 
   if (!transcript) throw new Error("Transcript not found");
+
+  const schoolName = transcript.result.student.school?.name || null;
+  if (transcript.schoolName !== schoolName) {
+    transcript = await generateTranscript(transcript.resultId);
+  }
 
   const filePath = path.join(process.cwd(), "uploads", "transcripts", transcript.fileName);
   if (!fs.existsSync(filePath)) throw new Error("Transcript file not found");
@@ -78,6 +104,7 @@ const generateTranscript = async (resultId) => {
               course: true,
             },
           },
+          school: true,
         },
       },
 
@@ -95,13 +122,13 @@ const generateTranscript = async (resultId) => {
     throw new Error("Result not found");
   }
 
-  // If transcript already exists, return it
-  if (result.transcript) {
-    return result.transcript;
-  }
-
   const student = result.student;
   const exam = result.exam;
+  const schoolName = student.school?.name || null;
+
+  if (result.transcript && result.transcript.schoolName === schoolName) {
+    return result.transcript;
+  }
 
   // Create transcript directory
   const transcriptDirectory = path.join(
@@ -171,6 +198,7 @@ const generateTranscript = async (resultId) => {
     .text(
       `Registration Number: ${student.registrationNumber}`
     )
+    .text(`School: ${student.school?.name || "Not specified"}`)
     .text(`Phone Number: ${student.phoneNumber}`)
     .text(`Course: ${exam.course.name}`)
     .text(`Course Code: ${exam.course.code}`);
@@ -252,14 +280,20 @@ const generateTranscript = async (resultId) => {
   });
 
   // Save transcript record
-  const transcript = await prisma.transcript.create({
-    data: {
-      studentId: student.id,
-      resultId: result.id,
-      fileUrl: `/uploads/transcripts/${fileName}`,
-      fileName,
-    },
-  });
+  const transcriptData = {
+    studentId: student.id,
+    resultId: result.id,
+    fileUrl: `/uploads/transcripts/${fileName}`,
+    fileName,
+    schoolName,
+    generatedAt: new Date(),
+  };
+  const transcript = result.transcript
+    ? await prisma.transcript.update({
+        where: { id: result.transcript.id },
+        data: transcriptData,
+      })
+    : await prisma.transcript.create({ data: transcriptData });
 
   return transcript;
 };

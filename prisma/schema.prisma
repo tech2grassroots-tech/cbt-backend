@@ -71,12 +71,14 @@ model User {
 model Student {
   id                 String  @id @default(uuid())
   userId             String  @unique
+  schoolId           String?
   registrationNumber String  @unique
   fullName           String
   phoneNumber        String
   profileImage       String?
 
-  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  user   User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  school School? @relation(fields: [schoolId], references: [id], onDelete: Restrict)
 
   enrollments  Enrollment[]
   examSessions ExamSession[]
@@ -88,6 +90,21 @@ model Student {
 
   @@index([fullName])
   @@index([phoneNumber])
+  @@index([schoolId])
+}
+
+// ========================================
+// SCHOOL
+// ========================================
+
+model School {
+  id        String    @id @default(uuid())
+  name      String    @unique
+  isActive  Boolean   @default(true)
+  students  Student[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 }
 
 // ========================================
@@ -308,6 +325,7 @@ model Transcript {
 
   fileUrl  String
   fileName String
+  schoolName String?
 
   generatedAt DateTime @default(now())
 
